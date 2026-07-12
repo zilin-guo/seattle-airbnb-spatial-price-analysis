@@ -1,0 +1,2 @@
+selected_model,validation,MAE_log,RMSE_log,R2,MAE_USD_uncorrected
+XGBoost,GroupKFold by neighbourhood,0.22537980441863523,0.29655955229020325,0.7249362308732266,30.190469762803122

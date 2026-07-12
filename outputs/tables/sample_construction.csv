@@ -1,0 +1,8 @@
+Step,Records removed,Records remaining
+Raw listings,0,3818
+Drop duplicate listing IDs,0,3818
+Drop missing price,0,3818
+Drop price <= 0,0,3818
+Drop invalid coordinates,0,3818
+Drop missing core categorical fields,0,3818
+No high-price trimming applied,0,3818

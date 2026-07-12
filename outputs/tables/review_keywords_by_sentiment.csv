@@ -1,0 +1,26 @@
+sentiment_group,term_type,rank,term,review_count,share_of_sentiment_group_reviews
+Positive,Keyword,1,great,42443,51.4
+Positive,Keyword,2,clean,28002,33.9
+Positive,Keyword,3,location,26832,32.5
+Positive,Keyword,4,comfortable,23201,28.1
+Positive,Keyword,5,host,19135,23.2
+Positive,Keyword,6,nice,18959,23.0
+Positive,Keyword,7,neighborhood,16779,20.3
+Positive,Keyword,8,recommend,16154,19.6
+Positive,Keyword,9,easy,15909,19.3
+Positive,Keyword,10,home,15387,18.6
+Negative,Keyword,1,location,114,15.8
+Negative,Keyword,2,clean,111,15.4
+Negative,Keyword,3,host,106,14.7
+Negative,Keyword,4,bed,100,13.9
+Negative,Keyword,5,bathroom,90,12.5
+Negative,Keyword,6,downtown,80,11.1
+Negative,Keyword,7,kitchen,77,10.7
+Negative,Keyword,8,day,76,10.5
+Negative,Keyword,9,experience,76,10.5
+Negative,Keyword,10,left,73,10.1
+Negative,Phrase,1,not clean,30,4.2
+Negative,Phrase,2,did not work,22,3.1
+Negative,Phrase,3,not recommend,19,2.6
+Negative,Phrase,4,not good,16,2.2
+Negative,Phrase,5,not able,14,1.9

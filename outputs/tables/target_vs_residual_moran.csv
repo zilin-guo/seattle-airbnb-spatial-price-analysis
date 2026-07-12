@@ -1,0 +1,3 @@
+moran_i,expected_i,p_sim,z_sim,permutations,variable,k_neighbours,row_standardised,duplicate_coordinates_jittered,stage,selected_model
+0.18337221136915557,-0.00026198585276395077,0.001,23.899485859027504,999,log_price,8,True,0.0,Target log(price),
+0.0616565352940492,-0.00026198585276395077,0.001,8.40468855577048,999,GroupKFold out-of-fold residual,8,,,OOF residual,XGBoost

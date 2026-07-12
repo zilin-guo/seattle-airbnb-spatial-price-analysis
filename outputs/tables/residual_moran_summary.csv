@@ -1,0 +1,2 @@
+moran_i,expected_i,p_sim,z_sim,permutations,variable,selected_model,k_neighbours
+0.0616565352940492,-0.00026198585276395077,0.001,8.40468855577048,999,GroupKFold out-of-fold residual,XGBoost,8

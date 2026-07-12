@@ -1,0 +1,171 @@
+feature,mean_abs_shap
+Days since last review,0.0708567286610604
+Bedrooms,0.06797340973218284
+Accommodation capacity,0.06418187764088315
+Latitude,0.0476445653875669
+Bathrooms,0.04380215599536899
+Longitude,0.03945232532819115
+Overall review score,0.03858693257570267
+Reviews per month,0.03245698906580607
+Host listing count,0.02886465990940731
+Availability days,0.027026616505781823
+Mean comment length,0.026931220666567494
+Elevator in building,0.02483299327294032
+Mean review sentiment,0.024039112953344977
+Weekend price premium,0.02290360474586486
+Amenity count,0.021954149508476246
+Beds,0.019735895550251025
+Air conditioning,0.018433771610260042
+Number of reviews,0.01795304094155629
+Wireless internet,0.013965425690015139
+Guests included,0.011859277085463207
+Cleanliness review score,0.011837230805555965
+Host response rate,0.011300062819321938
+Minimum nights,0.008339821410179126
+Availability rate,0.008303313004970562
+TV,0.0068081486781438345
+Location review score,0.004924029040336593
+Free parking on premises,0.002609208540121699
+Family/kid friendly,0.0022932598590850884
+Washer,0.0017711879412333142
+Heating,0.0005424441218376219
+Amenity Dryer,0.00046693062384923025
+Kitchen,5.596847534179735e-05
+Neighbourhood: South Beacon Hill,0.0
+Neighbourhood: Ravenna,0.0
+Neighbourhood: Riverview,0.0
+Neighbourhood: Roosevelt,0.0
+Neighbourhood: Roxhill,0.0
+Neighbourhood: Seaview,0.0
+Neighbourhood: Seward Park,0.0
+Neighbourhood: South Delridge,0.0
+Neighbourhood: Portage Bay,0.0
+Neighbourhood: South Lake Union,0.0
+Neighbourhood: South Park,0.0
+Neighbourhood: Southeast Magnolia,0.0
+Neighbourhood: Stevens,0.0
+Neighbourhood: Sunset Hill,0.0
+Neighbourhood: University District,0.0
+Neighbourhood: Rainier Beach,0.0
+Neighbourhood: Pinehurst,0.0
+Neighbourhood: Pioneer Square,0.0
+Neighbourhood: Mid-Beacon Hill,0.0
+Neighbourhood: Pike-Market,0.0
+Neighbourhood: Phinney Ridge,0.0
+Neighbourhood: Olympic Hills,0.0
+Neighbourhood: North Queen Anne,0.0
+Neighbourhood: North Delridge,0.0
+Neighbourhood: North College Park,0.0
+Neighbourhood: North Beacon Hill,0.0
+Neighbourhood: North Beach/Blue Ridge,0.0
+Neighbourhood: North Admiral,0.0
+Neighbourhood: Mount Baker,0.0
+Neighbourhood: Montlake,0.0
+Neighbourhood: Minor,0.0
+Neighbourhood: View Ridge,0.0
+Neighbourhood: Victory Heights,0.0
+Neighbourhood group: Downtown,0.0
+Neighbourhood: Wallingford,0.0
+Host is superhost: f,0.0
+Neighbourhood group: Other neighborhoods,0.0
+Neighbourhood group: Queen Anne,0.0
+Neighbourhood group: Rainier Valley,0.0
+Neighbourhood group: Seward Park,0.0
+Neighbourhood group: University District,0.0
+Neighbourhood group: West Seattle,0.0
+Host is superhost: t,0.0
+Neighbourhood: Wedgwood,0.0
+Host identity verified: f,0.0
+Host identity verified: t,0.0
+Instant bookable: f,0.0
+Instant bookable: t,0.0
+Cancellation policy: flexible,0.0
+Cancellation policy: moderate,0.0
+Neighbourhood group: Northgate,0.0
+Neighbourhood group: Magnolia,0.0
+Neighbourhood group: Lake City,0.0
+Neighbourhood group: Interbay,0.0
+Neighbourhood: Matthews Beach,0.0
+Neighbourhood group: Delridge,0.0
+Neighbourhood group: Central Area,0.0
+Neighbourhood group: Cascade,0.0
+Neighbourhood group: Capitol Hill,0.0
+Neighbourhood group: Beacon Hill,0.0
+Neighbourhood group: Ballard,0.0
+Neighbourhood: Yesler Terrace,0.0
+Neighbourhood: Windermere,0.0
+Neighbourhood: Whittier Heights,0.0
+Neighbourhood: Westlake,0.0
+Neighbourhood: West Woodland,0.0
+Neighbourhood: West Queen Anne,0.0
+Neighbourhood: Meadowbrook,0.0
+Neighbourhood: Harrison/Denny-Blaine,0.0
+Neighbourhood: Maple Leaf,0.0
+Bed type: Pull-out Sofa,0.0
+Property type: Townhouse,0.0
+Property type: Treehouse,0.0
+Property type: Yurt,0.0
+Bed type: Airbed,0.0
+Bed type: Couch,0.0
+Bed type: Futon,0.0
+Bed type: Real Bed,0.0
+Neighbourhood: Brighton,0.0
+Neighbourhood: Adams,0.0
+Neighbourhood: Alki,0.0
+Neighbourhood: Arbor Heights,0.0
+Neighbourhood: Atlantic,0.0
+Neighbourhood: Belltown,0.0
+Neighbourhood: Bitter Lake,0.0
+Property type: Tent,0.0
+Property type: Other,0.0
+Property type: Loft,0.0
+Property type: House,0.0
+Property type: Dorm,0.0
+Property type: Condominium,0.0
+Property type: Chalet,0.0
+Property type: Camper/RV,0.0
+Property type: Cabin,0.0
+Property type: Bungalow,0.0
+Property type: Boat,0.0
+Property type: Bed & Breakfast,0.0
+Property type: Apartment,0.0
+Shared room,0.0
+Private room,0.0
+Entire home/apartment,0.0
+Host acceptance rate,0.0
+Neighbourhood: Briarcliff,0.0
+Neighbourhood: Broadview,0.0
+Neighbourhood: Mann,0.0
+Neighbourhood: International District,0.0
+Neighbourhood: Haller Lake,0.0
+Neighbourhood: High Point,0.0
+Neighbourhood: Highland Park,0.0
+Neighbourhood: Holly Park,0.0
+Neighbourhood: Industrial District,0.0
+Neighbourhood: Interbay,0.0
+Neighbourhood: Laurelhurst,0.0
+Neighbourhood: Broadway,0.0
+Neighbourhood: Lawton Park,0.0
+Neighbourhood: Leschi,0.0
+Neighbourhood: Lower Queen Anne,0.0
+Neighbourhood: Loyal Heights,0.0
+Neighbourhood: Madison Park,0.0
+Neighbourhood: Madrona,0.0
+Neighbourhood: Greenwood,0.0
+Neighbourhood: Green Lake,0.0
+Neighbourhood: Georgetown,0.0
+Neighbourhood: Genesee,0.0
+Neighbourhood: Gatewood,0.0
+Neighbourhood: Fremont,0.0
+Neighbourhood: First Hill,0.0
+Neighbourhood: Fauntleroy,0.0
+Neighbourhood: Fairmount Park,0.0
+Neighbourhood: Eastlake,0.0
+Neighbourhood: East Queen Anne,0.0
+Neighbourhood: Dunlap,0.0
+Neighbourhood: Crown Hill,0.0
+Neighbourhood: Columbia City,0.0
+Neighbourhood: Central Business District,0.0
+Neighbourhood: Cedar Park,0.0
+Neighbourhood: Bryant,0.0
+Cancellation policy: strict,0.0

@@ -1,0 +1,2 @@
+moran_i,expected_i,p_sim,z_sim,permutations,variable,k_neighbours,row_standardised,duplicate_coordinates_jittered
+0.18337221136915557,-0.00026198585276395077,0.001,23.899485859027504,999,log_price,8,True,0

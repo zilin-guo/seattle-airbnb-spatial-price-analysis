@@ -1,0 +1,6 @@
+check,value
+Original CRS,EPSG:4326
+Projected CRS for distance work,EPSG:32610
+Latitude min/max,47.5051 to 47.7334
+Longitude min/max,-122.4172 to -122.2406
+Invalid geometries,0

@@ -1,0 +1,7 @@
+model,role,hyperparameter_choice
+Naive mean,Reference baseline,Mean of training fold
+Simple Ridge baseline,Small feature baseline,Pre-specified alpha=1
+Linear Regression,Interpretable linear benchmark,Default sklearn parameters
+Ridge,Regularised linear benchmark,Pre-specified alpha=10
+Random Forest,Non-linear benchmark,"Pre-specified n_estimators=120, min_samples_leaf=3"
+XGBoost,Gradient-boosted tree benchmark,Pre-specified moderate-depth settings

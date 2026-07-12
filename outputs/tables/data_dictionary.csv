@@ -1,0 +1,55 @@
+Variable,Analysis role,Data type,Definition,Transformation,Missing value handling
+price_numeric,Target source,numeric,Listing nightly price in USD,Currency string converted to float,Rows with missing or non-positive price removed
+log_price,Target,numeric,Natural log of nightly price,np.log(price_numeric),Requires price > 0
+accommodates,Predictor,numeric,Feature used in the prediction pipeline,Imputed inside CV pipeline,Median imputation
+bathrooms,Predictor,numeric,Feature used in the prediction pipeline,Imputed inside CV pipeline,Median imputation
+bedrooms,Predictor,numeric,Feature used in the prediction pipeline,Imputed inside CV pipeline,Median imputation
+beds,Predictor,numeric,Feature used in the prediction pipeline,Imputed inside CV pipeline,Median imputation
+guests_included,Predictor,numeric,Feature used in the prediction pipeline,Imputed inside CV pipeline,Median imputation
+minimum_nights,Predictor,numeric,Feature used in the prediction pipeline,Imputed inside CV pipeline,Median imputation
+availability_365,Predictor,numeric,Feature used in the prediction pipeline,Imputed inside CV pipeline,Median imputation
+availability_rate,Predictor,numeric,Feature used in the prediction pipeline,Imputed inside CV pipeline,Median imputation
+number_of_reviews,Predictor,numeric,Feature used in the prediction pipeline,Imputed inside CV pipeline,Median imputation
+reviews_per_month,Predictor,numeric,Feature used in the prediction pipeline,Imputed inside CV pipeline,Median imputation
+review_scores_rating_100,Predictor,numeric,Feature used in the prediction pipeline,Imputed inside CV pipeline,Median imputation
+review_scores_cleanliness,Predictor,numeric,Feature used in the prediction pipeline,Imputed inside CV pipeline,Median imputation
+review_scores_location,Predictor,numeric,Feature used in the prediction pipeline,Imputed inside CV pipeline,Median imputation
+host_listings_count,Predictor,numeric,Feature used in the prediction pipeline,Imputed inside CV pipeline,Median imputation
+host_response_rate_numeric,Predictor,numeric,Feature used in the prediction pipeline,Imputed inside CV pipeline,Median imputation
+host_acceptance_rate_numeric,Predictor,numeric,Feature used in the prediction pipeline,Imputed inside CV pipeline,Median imputation
+latitude,Geographic predictor,numeric,Feature used in the prediction pipeline,Imputed inside CV pipeline,Median imputation
+longitude,Geographic predictor,numeric,Feature used in the prediction pipeline,Imputed inside CV pipeline,Median imputation
+amenity_count,Predictor,numeric,Feature used in the prediction pipeline,Imputed inside CV pipeline,Median imputation
+vader_mean,Review text predictor,numeric,Feature used in the prediction pipeline,Imputed inside CV pipeline,Median imputation
+comment_length_mean,Review text predictor,numeric,Feature used in the prediction pipeline,Imputed inside CV pipeline,Median imputation
+days_since_last_review,Predictor,numeric,Feature used in the prediction pipeline,Imputed inside CV pipeline,Median imputation
+weekend_price_premium,Predictor,numeric,Feature used in the prediction pipeline,Imputed inside CV pipeline,Median imputation
+amenity_wireless_internet,Predictor,numeric,Feature used in the prediction pipeline,Imputed inside CV pipeline,Median imputation
+amenity_kitchen,Predictor,numeric,Feature used in the prediction pipeline,Imputed inside CV pipeline,Median imputation
+amenity_heating,Predictor,numeric,Feature used in the prediction pipeline,Imputed inside CV pipeline,Median imputation
+amenity_washer,Predictor,numeric,Feature used in the prediction pipeline,Imputed inside CV pipeline,Median imputation
+amenity_dryer,Predictor,numeric,Feature used in the prediction pipeline,Imputed inside CV pipeline,Median imputation
+amenity_free_parking_on_premises,Predictor,numeric,Feature used in the prediction pipeline,Imputed inside CV pipeline,Median imputation
+amenity_air_conditioning,Predictor,numeric,Feature used in the prediction pipeline,Imputed inside CV pipeline,Median imputation
+amenity_elevator_in_building,Predictor,numeric,Feature used in the prediction pipeline,Imputed inside CV pipeline,Median imputation
+amenity_tv,Predictor,numeric,Feature used in the prediction pipeline,Imputed inside CV pipeline,Median imputation
+amenity_family_kid_friendly,Predictor,numeric,Feature used in the prediction pipeline,Imputed inside CV pipeline,Median imputation
+room_type,Categorical predictor,category,Categorical listing or host field,One-hot encoded inside CV pipeline,Most frequent imputation
+property_type,Categorical predictor,category,Categorical listing or host field,One-hot encoded inside CV pipeline,Most frequent imputation
+bed_type,Categorical predictor,category,Categorical listing or host field,One-hot encoded inside CV pipeline,Most frequent imputation
+neighbourhood_cleansed,Categorical predictor,category,Categorical listing or host field,One-hot encoded inside CV pipeline,Most frequent imputation
+neighbourhood_group_cleansed,Categorical predictor,category,Categorical listing or host field,One-hot encoded inside CV pipeline,Most frequent imputation
+host_is_superhost,Categorical predictor,category,Categorical listing or host field,One-hot encoded inside CV pipeline,Most frequent imputation
+host_identity_verified,Categorical predictor,category,Categorical listing or host field,One-hot encoded inside CV pipeline,Most frequent imputation
+instant_bookable,Categorical predictor,category,Categorical listing or host field,One-hot encoded inside CV pipeline,Most frequent imputation
+cancellation_policy,Categorical predictor,category,Categorical listing or host field,One-hot encoded inside CV pipeline,Most frequent imputation
+amenity_wireless_internet,Amenity predictor,binary,Indicator derived from amenities text,Parsed from amenities list,0 if absent
+amenity_kitchen,Amenity predictor,binary,Indicator derived from amenities text,Parsed from amenities list,0 if absent
+amenity_heating,Amenity predictor,binary,Indicator derived from amenities text,Parsed from amenities list,0 if absent
+amenity_washer,Amenity predictor,binary,Indicator derived from amenities text,Parsed from amenities list,0 if absent
+amenity_dryer,Amenity predictor,binary,Indicator derived from amenities text,Parsed from amenities list,0 if absent
+amenity_free_parking_on_premises,Amenity predictor,binary,Indicator derived from amenities text,Parsed from amenities list,0 if absent
+amenity_air_conditioning,Amenity predictor,binary,Indicator derived from amenities text,Parsed from amenities list,0 if absent
+amenity_elevator_in_building,Amenity predictor,binary,Indicator derived from amenities text,Parsed from amenities list,0 if absent
+amenity_tv,Amenity predictor,binary,Indicator derived from amenities text,Parsed from amenities list,0 if absent
+amenity_family_kid_friendly,Amenity predictor,binary,Indicator derived from amenities text,Parsed from amenities list,0 if absent
