@@ -1,8 +1,6 @@
 # Seattle Airbnb Spatial Price Analysis
 
-This project analyses Seattle Airbnb nightly prices using spatial statistics and machine learning. It asks whether prices are spatially clustered, compares predictive models for log nightly price, uses SHAP to interpret the selected model, and tests whether spatial autocorrelation remains in out-of-fold residuals. The analysis is predictive and associational: it describes price patterns and model behaviour, but it does not estimate causal effects.
-
-Python | GeoPandas | PySAL | scikit-learn | XGBoost | SHAP | GWR
+This project analyses Seattle Airbnb nightly prices using spatial statistics, natural language processing, and machine learning. It asks whether prices are spatially clustered, compares predictive models for log nightly price, uses SHAP to interpret the selected model, and tests whether spatial autocorrelation remains in out-of-fold residuals. The analysis is predictive and associational: it describes price patterns and model behaviour, but it does not estimate causal effects.
 
 ![Spatial distribution of Seattle Airbnb log price](outputs/figures/spatial_log_price_labels.png)
 
@@ -113,12 +111,6 @@ On Windows:
 
 ```bash
 .venv\Scripts\activate
-```
-
-On macOS or Linux:
-
-```bash
-source .venv/bin/activate
 ```
 
 Install packages:
